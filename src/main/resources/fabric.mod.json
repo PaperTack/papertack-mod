@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "papertack",
+  "version": "${version}",
+  "name": "PaperTack",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/papertack/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.papertack.fabric.PaperTack"
+    ]
+  },
+  "mixins": [
+    "papertack.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}
